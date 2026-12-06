@@ -1,0 +1,8 @@
+# runtime data: user database, keystores, server keys
+data/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.enc
